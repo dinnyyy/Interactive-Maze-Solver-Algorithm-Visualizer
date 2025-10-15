@@ -8,7 +8,7 @@ A comprehensive Python-based maze generation and pathfinding visualization tool 
 
 1. **Play Mode** - Manually navigate through procedurally generated mazes
    - Keyboard-controlled player movement
-   - Dynamic maze size selection (3x3 to 161x161)
+   - Dynamic maze size selection 
    - Real-time collision detection
 
 2. **Watch Mode** - Visualize pathfinding algorithms in action
