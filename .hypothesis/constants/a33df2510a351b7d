@@ -1,0 +1,4 @@
+# file: C:\Users\joshd\AppData\Roaming\Python\Python313\site-packages\packaging\markers.py
+# hypothesis_version: 6.139.1
+
+['!=', '(', ')', '+', '.', '<', '<=', '==', '>', '>=', 'InvalidMarker', 'Marker', 'UndefinedComparison', 'and', 'default_environment', 'dict[str, str]', 'extra', 'final', 'implementation_name', 'in', 'local', 'not in', 'or', 'os_name', 'platform_machine', 'platform_release', 'platform_system', 'platform_version', 'python_full_version', 'python_version', 'sys_platform']

@@ -1,0 +1,4 @@
+# file: C:\Users\joshd\AppData\Roaming\Python\Python313\site-packages\traitlets\utils\descriptions.py
+# hypothesis_version: 6.139.1
+
+["''", '.', '[\\W_]+', 'a', 'a ', 'aeiou', 'an', 'an ', "at '%s'", 'builtins', 'the', 'the ']

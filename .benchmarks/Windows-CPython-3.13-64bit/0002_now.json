@@ -1,0 +1,1500 @@
+{
+    "machine_info": {
+        "node": "dinnys_laptop",
+        "processor": "AMD64 Family 23 Model 96 Stepping 1, AuthenticAMD",
+        "machine": "AMD64",
+        "python_compiler": "MSC v.1942 64 bit (AMD64)",
+        "python_implementation": "CPython",
+        "python_implementation_version": "3.13.1",
+        "python_version": "3.13.1",
+        "python_build": [
+            "tags/v3.13.1:0671451",
+            "Dec  3 2024 19:06:28"
+        ],
+        "release": "11",
+        "system": "Windows",
+        "cpu": {
+            "python_version": "3.13.1.final.0 (64 bit)",
+            "cpuinfo_version": [
+                9,
+                0,
+                0
+            ],
+            "cpuinfo_version_string": "9.0.0",
+            "arch": "X86_64",
+            "bits": 64,
+            "count": 12,
+            "arch_string_raw": "AMD64",
+            "vendor_id_raw": "AuthenticAMD",
+            "brand_raw": "AMD Ryzen 5 Microsoft Surface (R) Edition",
+            "hz_actual_friendly": "1.9960 GHz",
+            "hz_actual": [
+                1996000000,
+                0
+            ],
+            "l2_cache_size": 3145728,
+            "stepping": 1,
+            "model": 96,
+            "family": 23,
+            "l3_cache_size": 8388608,
+            "hz_advertised_friendly": "2.1960 GHz",
+            "hz_advertised": [
+                2196000000,
+                0
+            ],
+            "flags": [
+                "3dnow",
+                "3dnowprefetch",
+                "abm",
+                "adx",
+                "aes",
+                "apic",
+                "avx",
+                "avx2",
+                "bmi1",
+                "bmi2",
+                "clflush",
+                "clflushopt",
+                "clwb",
+                "cmov",
+                "cmp_legacy",
+                "cr8_legacy",
+                "cx16",
+                "cx8",
+                "de",
+                "dts",
+                "f16c",
+                "fma",
+                "fpu",
+                "fxsr",
+                "ht",
+                "hypervisor",
+                "ia64",
+                "lahf_lm",
+                "mca",
+                "mce",
+                "misalignsse",
+                "mmx",
+                "monitor",
+                "movbe",
+                "msr",
+                "mtrr",
+                "osvw",
+                "osxsave",
+                "pae",
+                "pat",
+                "pclmulqdq",
+                "perfctr_core",
+                "pge",
+                "pni",
+                "popcnt",
+                "pqe",
+                "pqm",
+                "pse",
+                "pse36",
+                "rdpid",
+                "rdrnd",
+                "rdseed",
+                "sep",
+                "sepamd",
+                "serial",
+                "sha",
+                "smap",
+                "smep",
+                "ss",
+                "sse",
+                "sse2",
+                "sse4_1",
+                "sse4_2",
+                "sse4a",
+                "ssse3",
+                "tm",
+                "topoext",
+                "tsc",
+                "umip",
+                "vme",
+                "wdt",
+                "xsave"
+            ],
+            "l2_cache_line_size": 512,
+            "l2_cache_associativity": 6
+        }
+    },
+    "commit_info": {
+        "id": "9892c9cf36605b2073519249b6f37b84a32d9c62",
+        "time": "2025-10-08T15:32:45+11:00",
+        "author_time": "2025-10-08T15:32:45+11:00",
+        "dirty": true,
+        "project": "jdin0044",
+        "branch": "D1_maze"
+    },
+    "benchmarks": [
+        {
+            "group": null,
+            "name": "test_solver_benchmark[Astar-astar_solve-11]",
+            "fullname": "tests/test_performance/test_regression.py::test_solver_benchmark[Astar-astar_solve-11]",
+            "params": {
+                "algo_name": "Astar",
+                "algo_func": "UNSERIALIZABLE[<function astar_solve at 0x000001E2D9B80220>]",
+                "maze_size": 11
+            },
+            "param": "Astar-astar_solve-11",
+            "extra_info": {},
+            "options": {
+                "disable_gc": false,
+                "timer": "perf_counter",
+                "min_rounds": 5,
+                "max_time": 1.0,
+                "min_time": 5e-06,
+                "warmup": false
+            },
+            "stats": {
+                "min": 0.00026320002507418394,
+                "max": 0.003511899965815246,
+                "mean": 0.00029677375888852435,
+                "stddev": 0.00011242843957517689,
+                "rounds": 2637,
+                "median": 0.00026729993987828493,
+                "iqr": 1.1299998732283711e-05,
+                "q1": 0.00026599992997944355,
+                "q3": 0.00027729992871172726,
+                "iqr_outliers": 475,
+                "stddev_outliers": 152,
+                "outliers": "152;475",
+                "ld15iqr": 0.00026320002507418394,
+                "hd15iqr": 0.00029429991263896227,
+                "ops": 3369.5701525134673,
+                "total": 0.7825924021890387,
+                "iterations": 1
+            }
+        },
+        {
+            "group": null,
+            "name": "test_solver_benchmark[Astar-astar_solve-21]",
+            "fullname": "tests/test_performance/test_regression.py::test_solver_benchmark[Astar-astar_solve-21]",
+            "params": {
+                "algo_name": "Astar",
+                "algo_func": "UNSERIALIZABLE[<function astar_solve at 0x000001E2D9B80220>]",
+                "maze_size": 21
+            },
+            "param": "Astar-astar_solve-21",
+            "extra_info": {},
+            "options": {
+                "disable_gc": false,
+                "timer": "perf_counter",
+                "min_rounds": 5,
+                "max_time": 1.0,
+                "min_time": 5e-06,
+                "warmup": false
+            },
+            "stats": {
+                "min": 0.0003578999312594533,
+                "max": 0.0015442000003531575,
+                "mean": 0.00039707248815015625,
+                "stddev": 8.802344569267077e-05,
+                "rounds": 2479,
+                "median": 0.0003629999700933695,
+                "iqr": 1.847505336627364e-05,
+                "q1": 0.0003613999579101801,
+                "q3": 0.00037987501127645373,
+                "iqr_outliers": 415,
+                "stddev_outliers": 279,
+                "outliers": "279;415",
+                "ld15iqr": 0.0003578999312594533,
+                "hd15iqr": 0.0004075999604538083,
+                "ops": 2518.431847692862,
+                "total": 0.9843426981242374,
+                "iterations": 1
+            }
+        },
+        {
+            "group": null,
+            "name": "test_solver_benchmark[Astar-astar_solve-41]",
+            "fullname": "tests/test_performance/test_regression.py::test_solver_benchmark[Astar-astar_solve-41]",
+            "params": {
+                "algo_name": "Astar",
+                "algo_func": "UNSERIALIZABLE[<function astar_solve at 0x000001E2D9B80220>]",
+                "maze_size": 41
+            },
+            "param": "Astar-astar_solve-41",
+            "extra_info": {},
+            "options": {
+                "disable_gc": false,
+                "timer": "perf_counter",
+                "min_rounds": 5,
+                "max_time": 1.0,
+                "min_time": 5e-06,
+                "warmup": false
+            },
+            "stats": {
+                "min": 0.0013523000525310636,
+                "max": 0.00291600008495152,
+                "mean": 0.0015151124099197974,
+                "stddev": 0.0002509424381066694,
+                "rounds": 677,
+                "median": 0.0014063999988138676,
+                "iqr": 0.00013509998098015785,
+                "q1": 0.0013775750121567398,
+                "q3": 0.0015126749931368977,
+                "iqr_outliers": 97,
+                "stddev_outliers": 85,
+                "outliers": "85;97",
+                "ld15iqr": 0.0013523000525310636,
+                "hd15iqr": 0.0017167999176308513,
+                "ops": 660.0170346785919,
+                "total": 1.025731101515703,
+                "iterations": 1
+            }
+        },
+        {
+            "group": null,
+            "name": "test_solver_benchmark[Astar-astar_solve-81]",
+            "fullname": "tests/test_performance/test_regression.py::test_solver_benchmark[Astar-astar_solve-81]",
+            "params": {
+                "algo_name": "Astar",
+                "algo_func": "UNSERIALIZABLE[<function astar_solve at 0x000001E2D9B80220>]",
+                "maze_size": 81
+            },
+            "param": "Astar-astar_solve-81",
+            "extra_info": {},
+            "options": {
+                "disable_gc": false,
+                "timer": "perf_counter",
+                "min_rounds": 5,
+                "max_time": 1.0,
+                "min_time": 5e-06,
+                "warmup": false
+            },
+            "stats": {
+                "min": 0.004942500032484531,
+                "max": 0.006992899929173291,
+                "mean": 0.00532960406907964,
+                "stddev": 0.00038632425490138435,
+                "rounds": 172,
+                "median": 0.005159599939361215,
+                "iqr": 0.000470649974886328,
+                "q1": 0.005070350016467273,
+                "q3": 0.005540999991353601,
+                "iqr_outliers": 5,
+                "stddev_outliers": 28,
+                "outliers": "28;5",
+                "ld15iqr": 0.004942500032484531,
+                "hd15iqr": 0.006261899950914085,
+                "ops": 187.6311986854003,
+                "total": 0.9166918998816982,
+                "iterations": 1
+            }
+        },
+        {
+            "group": null,
+            "name": "test_solver_benchmark[Astar-astar_solve-101]",
+            "fullname": "tests/test_performance/test_regression.py::test_solver_benchmark[Astar-astar_solve-101]",
+            "params": {
+                "algo_name": "Astar",
+                "algo_func": "UNSERIALIZABLE[<function astar_solve at 0x000001E2D9B80220>]",
+                "maze_size": 101
+            },
+            "param": "Astar-astar_solve-101",
+            "extra_info": {},
+            "options": {
+                "disable_gc": false,
+                "timer": "perf_counter",
+                "min_rounds": 5,
+                "max_time": 1.0,
+                "min_time": 5e-06,
+                "warmup": false
+            },
+            "stats": {
+                "min": 0.00702290004119277,
+                "max": 0.010935999918729067,
+                "mean": 0.0077723249948273105,
+                "stddev": 0.0007288617002904526,
+                "rounds": 108,
+                "median": 0.007547900022473186,
+                "iqr": 0.000979050004389137,
+                "q1": 0.007191799988504499,
+                "q3": 0.008170849992893636,
+                "iqr_outliers": 3,
+                "stddev_outliers": 16,
+                "outliers": "16;3",
+                "ld15iqr": 0.00702290004119277,
+                "hd15iqr": 0.00964669999666512,
+                "ops": 128.661629649497,
+                "total": 0.8394110994413495,
+                "iterations": 1
+            }
+        },
+        {
+            "group": null,
+            "name": "test_solver_benchmark[Astar-astar_solve-121]",
+            "fullname": "tests/test_performance/test_regression.py::test_solver_benchmark[Astar-astar_solve-121]",
+            "params": {
+                "algo_name": "Astar",
+                "algo_func": "UNSERIALIZABLE[<function astar_solve at 0x000001E2D9B80220>]",
+                "maze_size": 121
+            },
+            "param": "Astar-astar_solve-121",
+            "extra_info": {},
+            "options": {
+                "disable_gc": false,
+                "timer": "perf_counter",
+                "min_rounds": 5,
+                "max_time": 1.0,
+                "min_time": 5e-06,
+                "warmup": false
+            },
+            "stats": {
+                "min": 0.02869170007761568,
+                "max": 0.09371259994804859,
+                "mean": 0.03361932424630857,
+                "stddev": 0.010925550609675932,
+                "rounds": 33,
+                "median": 0.03161190007813275,
+                "iqr": 0.0016584000259172171,
+                "q1": 0.0307019249885343,
+                "q3": 0.03236032501445152,
+                "iqr_outliers": 3,
+                "stddev_outliers": 1,
+                "outliers": "1;3",
+                "ld15iqr": 0.02869170007761568,
+                "hd15iqr": 0.03612999990582466,
+                "ops": 29.744797744106975,
+                "total": 1.1094377001281828,
+                "iterations": 1
+            }
+        },
+        {
+            "group": null,
+            "name": "test_solver_benchmark[Astar-astar_solve-151]",
+            "fullname": "tests/test_performance/test_regression.py::test_solver_benchmark[Astar-astar_solve-151]",
+            "params": {
+                "algo_name": "Astar",
+                "algo_func": "UNSERIALIZABLE[<function astar_solve at 0x000001E2D9B80220>]",
+                "maze_size": 151
+            },
+            "param": "Astar-astar_solve-151",
+            "extra_info": {},
+            "options": {
+                "disable_gc": false,
+                "timer": "perf_counter",
+                "min_rounds": 5,
+                "max_time": 1.0,
+                "min_time": 5e-06,
+                "warmup": false
+            },
+            "stats": {
+                "min": 0.045646099955774844,
+                "max": 0.0602151999482885,
+                "mean": 0.04897952221411591,
+                "stddev": 0.004075597607432247,
+                "rounds": 18,
+                "median": 0.04736960004083812,
+                "iqr": 0.0022641000105068088,
+                "q1": 0.046915499959141016,
+                "q3": 0.049179599969647825,
+                "iqr_outliers": 2,
+                "stddev_outliers": 2,
+                "outliers": "2;2",
+                "ld15iqr": 0.045646099955774844,
+                "hd15iqr": 0.05839699995703995,
+                "ops": 20.416695688219676,
+                "total": 0.8816313998540863,
+                "iterations": 1
+            }
+        },
+        {
+            "group": null,
+            "name": "test_solver_benchmark[BFS-bfs_solve-11]",
+            "fullname": "tests/test_performance/test_regression.py::test_solver_benchmark[BFS-bfs_solve-11]",
+            "params": {
+                "algo_name": "BFS",
+                "algo_func": "UNSERIALIZABLE[<function bfs_solve at 0x000001E2D9B804A0>]",
+                "maze_size": 11
+            },
+            "param": "BFS-bfs_solve-11",
+            "extra_info": {},
+            "options": {
+                "disable_gc": false,
+                "timer": "perf_counter",
+                "min_rounds": 5,
+                "max_time": 1.0,
+                "min_time": 5e-06,
+                "warmup": false
+            },
+            "stats": {
+                "min": 0.0002442999975755811,
+                "max": 0.001193900010548532,
+                "mean": 0.00026643331901601944,
+                "stddev": 5.900903456716735e-05,
+                "rounds": 2203,
+                "median": 0.0002473000204190612,
+                "iqr": 7.79994297772646e-06,
+                "q1": 0.00024640001356601715,
+                "q3": 0.0002541999565437436,
+                "iqr_outliers": 343,
+                "stddev_outliers": 203,
+                "outliers": "203;343",
+                "ld15iqr": 0.0002442999975755811,
+                "hd15iqr": 0.0002658999292179942,
+                "ops": 3753.284325298198,
+                "total": 0.5869526017922908,
+                "iterations": 1
+            }
+        },
+        {
+            "group": null,
+            "name": "test_solver_benchmark[BFS-bfs_solve-21]",
+            "fullname": "tests/test_performance/test_regression.py::test_solver_benchmark[BFS-bfs_solve-21]",
+            "params": {
+                "algo_name": "BFS",
+                "algo_func": "UNSERIALIZABLE[<function bfs_solve at 0x000001E2D9B804A0>]",
+                "maze_size": 21
+            },
+            "param": "BFS-bfs_solve-21",
+            "extra_info": {},
+            "options": {
+                "disable_gc": false,
+                "timer": "perf_counter",
+                "min_rounds": 5,
+                "max_time": 1.0,
+                "min_time": 5e-06,
+                "warmup": false
+            },
+            "stats": {
+                "min": 0.0008462000405415893,
+                "max": 0.001991800032556057,
+                "mean": 0.0009227898421978555,
+                "stddev": 0.00014197872326770957,
+                "rounds": 1063,
+                "median": 0.0008623000467196107,
+                "iqr": 4.632497439160943e-05,
+                "q1": 0.0008549000194761902,
+                "q3": 0.0009012249938677996,
+                "iqr_outliers": 201,
+                "stddev_outliers": 133,
+                "outliers": "133;201",
+                "ld15iqr": 0.0008462000405415893,
+                "hd15iqr": 0.0009708999423310161,
+                "ops": 1083.6703594593641,
+                "total": 0.9809256022563204,
+                "iterations": 1
+            }
+        },
+        {
+            "group": null,
+            "name": "test_solver_benchmark[BFS-bfs_solve-41]",
+            "fullname": "tests/test_performance/test_regression.py::test_solver_benchmark[BFS-bfs_solve-41]",
+            "params": {
+                "algo_name": "BFS",
+                "algo_func": "UNSERIALIZABLE[<function bfs_solve at 0x000001E2D9B804A0>]",
+                "maze_size": 41
+            },
+            "param": "BFS-bfs_solve-41",
+            "extra_info": {},
+            "options": {
+                "disable_gc": false,
+                "timer": "perf_counter",
+                "min_rounds": 5,
+                "max_time": 1.0,
+                "min_time": 5e-06,
+                "warmup": false
+            },
+            "stats": {
+                "min": 0.003181600011885166,
+                "max": 0.004770200001075864,
+                "mean": 0.0034492189144067517,
+                "stddev": 0.0003263478308017204,
+                "rounds": 296,
+                "median": 0.0033022499992512167,
+                "iqr": 0.0002919500111602247,
+                "q1": 0.003233299998100847,
+                "q3": 0.0035252500092610717,
+                "iqr_outliers": 29,
+                "stddev_outliers": 45,
+                "outliers": "45;29",
+                "ld15iqr": 0.003181600011885166,
+                "hd15iqr": 0.004007500014267862,
+                "ops": 289.9207109827632,
+                "total": 1.0209687986643985,
+                "iterations": 1
+            }
+        },
+        {
+            "group": null,
+            "name": "test_solver_benchmark[BFS-bfs_solve-81]",
+            "fullname": "tests/test_performance/test_regression.py::test_solver_benchmark[BFS-bfs_solve-81]",
+            "params": {
+                "algo_name": "BFS",
+                "algo_func": "UNSERIALIZABLE[<function bfs_solve at 0x000001E2D9B804A0>]",
+                "maze_size": 81
+            },
+            "param": "BFS-bfs_solve-81",
+            "extra_info": {},
+            "options": {
+                "disable_gc": false,
+                "timer": "perf_counter",
+                "min_rounds": 5,
+                "max_time": 1.0,
+                "min_time": 5e-06,
+                "warmup": false
+            },
+            "stats": {
+                "min": 0.012430200004018843,
+                "max": 0.014462499995715916,
+                "mean": 0.013259908208330099,
+                "stddev": 0.0004899884565589772,
+                "rounds": 73,
+                "median": 0.01323530008085072,
+                "iqr": 0.0007617250375915319,
+                "q1": 0.012853224907303229,
+                "q3": 0.01361494994489476,
+                "iqr_outliers": 0,
+                "stddev_outliers": 24,
+                "outliers": "24;0",
+                "ld15iqr": 0.012430200004018843,
+                "hd15iqr": 0.014462499995715916,
+                "ops": 75.41530335570371,
+                "total": 0.9679732992080972,
+                "iterations": 1
+            }
+        },
+        {
+            "group": null,
+            "name": "test_solver_benchmark[BFS-bfs_solve-101]",
+            "fullname": "tests/test_performance/test_regression.py::test_solver_benchmark[BFS-bfs_solve-101]",
+            "params": {
+                "algo_name": "BFS",
+                "algo_func": "UNSERIALIZABLE[<function bfs_solve at 0x000001E2D9B804A0>]",
+                "maze_size": 101
+            },
+            "param": "BFS-bfs_solve-101",
+            "extra_info": {},
+            "options": {
+                "disable_gc": false,
+                "timer": "perf_counter",
+                "min_rounds": 5,
+                "max_time": 1.0,
+                "min_time": 5e-06,
+                "warmup": false
+            },
+            "stats": {
+                "min": 0.02016930002719164,
+                "max": 0.02807810006197542,
+                "mean": 0.021437955828015366,
+                "stddev": 0.0013141774810070494,
+                "rounds": 43,
+                "median": 0.021276299958117306,
+                "iqr": 0.0010570250160526484,
+                "q1": 0.02064802500535734,
+                "q3": 0.02170505002140999,
+                "iqr_outliers": 2,
+                "stddev_outliers": 3,
+                "outliers": "3;2",
+                "ld15iqr": 0.02016930002719164,
+                "hd15iqr": 0.024469200056046247,
+                "ops": 46.64623847639375,
+                "total": 0.9218321006046608,
+                "iterations": 1
+            }
+        },
+        {
+            "group": null,
+            "name": "test_solver_benchmark[BFS-bfs_solve-121]",
+            "fullname": "tests/test_performance/test_regression.py::test_solver_benchmark[BFS-bfs_solve-121]",
+            "params": {
+                "algo_name": "BFS",
+                "algo_func": "UNSERIALIZABLE[<function bfs_solve at 0x000001E2D9B804A0>]",
+                "maze_size": 121
+            },
+            "param": "BFS-bfs_solve-121",
+            "extra_info": {},
+            "options": {
+                "disable_gc": false,
+                "timer": "perf_counter",
+                "min_rounds": 5,
+                "max_time": 1.0,
+                "min_time": 5e-06,
+                "warmup": false
+            },
+            "stats": {
+                "min": 0.02860239997971803,
+                "max": 0.03342700004577637,
+                "mean": 0.030364599998574705,
+                "stddev": 0.0010117704917306923,
+                "rounds": 30,
+                "median": 0.030293249990791082,
+                "iqr": 0.0014993998920544982,
+                "q1": 0.029611900099553168,
+                "q3": 0.031111299991607666,
+                "iqr_outliers": 1,
+                "stddev_outliers": 8,
+                "outliers": "8;1",
+                "ld15iqr": 0.02860239997971803,
+                "hd15iqr": 0.03342700004577637,
+                "ops": 32.93308655628394,
+                "total": 0.9109379999572411,
+                "iterations": 1
+            }
+        },
+        {
+            "group": null,
+            "name": "test_solver_benchmark[BFS-bfs_solve-151]",
+            "fullname": "tests/test_performance/test_regression.py::test_solver_benchmark[BFS-bfs_solve-151]",
+            "params": {
+                "algo_name": "BFS",
+                "algo_func": "UNSERIALIZABLE[<function bfs_solve at 0x000001E2D9B804A0>]",
+                "maze_size": 151
+            },
+            "param": "BFS-bfs_solve-151",
+            "extra_info": {},
+            "options": {
+                "disable_gc": false,
+                "timer": "perf_counter",
+                "min_rounds": 5,
+                "max_time": 1.0,
+                "min_time": 5e-06,
+                "warmup": false
+            },
+            "stats": {
+                "min": 0.045724499970674515,
+                "max": 0.05327079992275685,
+                "mean": 0.04876240476455894,
+                "stddev": 0.0021368554787426844,
+                "rounds": 21,
+                "median": 0.04800850001629442,
+                "iqr": 0.0036079749988857657,
+                "q1": 0.04716097499476746,
+                "q3": 0.05076894999365322,
+                "iqr_outliers": 0,
+                "stddev_outliers": 7,
+                "outliers": "7;0",
+                "ld15iqr": 0.045724499970674515,
+                "hd15iqr": 0.05327079992275685,
+                "ops": 20.507602215853208,
+                "total": 1.0240105000557378,
+                "iterations": 1
+            }
+        },
+        {
+            "group": null,
+            "name": "test_solver_benchmark[DFS-dfs_solve-11]",
+            "fullname": "tests/test_performance/test_regression.py::test_solver_benchmark[DFS-dfs_solve-11]",
+            "params": {
+                "algo_name": "DFS",
+                "algo_func": "UNSERIALIZABLE[<function dfs_solve at 0x000001E2D9B80720>]",
+                "maze_size": 11
+            },
+            "param": "DFS-dfs_solve-11",
+            "extra_info": {},
+            "options": {
+                "disable_gc": false,
+                "timer": "perf_counter",
+                "min_rounds": 5,
+                "max_time": 1.0,
+                "min_time": 5e-06,
+                "warmup": false
+            },
+            "stats": {
+                "min": 0.00013940001372247934,
+                "max": 0.0005558999255299568,
+                "mean": 0.00015813484710357987,
+                "stddev": 3.054705614517284e-05,
+                "rounds": 5702,
+                "median": 0.0001466000685468316,
+                "iqr": 1.680001150816679e-05,
+                "q1": 0.00014190003275871277,
+                "q3": 0.00015870004426687956,
+                "iqr_outliers": 782,
+                "stddev_outliers": 696,
+                "outliers": "696;782",
+                "ld15iqr": 0.00013940001372247934,
+                "hd15iqr": 0.00018399988766759634,
+                "ops": 6323.716867699567,
+                "total": 0.9016848981846124,
+                "iterations": 1
+            }
+        },
+        {
+            "group": null,
+            "name": "test_solver_benchmark[DFS-dfs_solve-21]",
+            "fullname": "tests/test_performance/test_regression.py::test_solver_benchmark[DFS-dfs_solve-21]",
+            "params": {
+                "algo_name": "DFS",
+                "algo_func": "UNSERIALIZABLE[<function dfs_solve at 0x000001E2D9B80720>]",
+                "maze_size": 21
+            },
+            "param": "DFS-dfs_solve-21",
+            "extra_info": {},
+            "options": {
+                "disable_gc": false,
+                "timer": "perf_counter",
+                "min_rounds": 5,
+                "max_time": 1.0,
+                "min_time": 5e-06,
+                "warmup": false
+            },
+            "stats": {
+                "min": 0.0007268000626936555,
+                "max": 0.0017136000096797943,
+                "mean": 0.000789644857083854,
+                "stddev": 0.00011272952507554103,
+                "rounds": 1264,
+                "median": 0.0007432999555021524,
+                "iqr": 3.339996328577399e-05,
+                "q1": 0.0007365000201389194,
+                "q3": 0.0007698999834246933,
+                "iqr_outliers": 218,
+                "stddev_outliers": 150,
+                "outliers": "150;218",
+                "ld15iqr": 0.0007268000626936555,
+                "hd15iqr": 0.0008211999665945768,
+                "ops": 1266.3920888347,
+                "total": 0.9981110993539914,
+                "iterations": 1
+            }
+        },
+        {
+            "group": null,
+            "name": "test_solver_benchmark[DFS-dfs_solve-41]",
+            "fullname": "tests/test_performance/test_regression.py::test_solver_benchmark[DFS-dfs_solve-41]",
+            "params": {
+                "algo_name": "DFS",
+                "algo_func": "UNSERIALIZABLE[<function dfs_solve at 0x000001E2D9B80720>]",
+                "maze_size": 41
+            },
+            "param": "DFS-dfs_solve-41",
+            "extra_info": {},
+            "options": {
+                "disable_gc": false,
+                "timer": "perf_counter",
+                "min_rounds": 5,
+                "max_time": 1.0,
+                "min_time": 5e-06,
+                "warmup": false
+            },
+            "stats": {
+                "min": 0.0013415999710559845,
+                "max": 0.00263440003618598,
+                "mean": 0.0014755642703720951,
+                "stddev": 0.00020753743765681163,
+                "rounds": 487,
+                "median": 0.0013774000108242035,
+                "iqr": 0.0001202249841298908,
+                "q1": 0.00136085000121966,
+                "q3": 0.0014810749853495508,
+                "iqr_outliers": 70,
+                "stddev_outliers": 65,
+                "outliers": "65;70",
+                "ld15iqr": 0.0013415999710559845,
+                "hd15iqr": 0.0016645999858155847,
+                "ops": 677.7068407517272,
+                "total": 0.7185997996712103,
+                "iterations": 1
+            }
+        },
+        {
+            "group": null,
+            "name": "test_solver_benchmark[DFS-dfs_solve-81]",
+            "fullname": "tests/test_performance/test_regression.py::test_solver_benchmark[DFS-dfs_solve-81]",
+            "params": {
+                "algo_name": "DFS",
+                "algo_func": "UNSERIALIZABLE[<function dfs_solve at 0x000001E2D9B80720>]",
+                "maze_size": 81
+            },
+            "param": "DFS-dfs_solve-81",
+            "extra_info": {},
+            "options": {
+                "disable_gc": false,
+                "timer": "perf_counter",
+                "min_rounds": 5,
+                "max_time": 1.0,
+                "min_time": 5e-06,
+                "warmup": false
+            },
+            "stats": {
+                "min": 0.0042273999424651265,
+                "max": 0.007305399980396032,
+                "mean": 0.004589976778163785,
+                "stddev": 0.000441893385993548,
+                "rounds": 155,
+                "median": 0.004435400012880564,
+                "iqr": 0.00037062502815388143,
+                "q1": 0.00431782504892908,
+                "q3": 0.004688450077082962,
+                "iqr_outliers": 10,
+                "stddev_outliers": 17,
+                "outliers": "17;10",
+                "ld15iqr": 0.0042273999424651265,
+                "hd15iqr": 0.005245200009085238,
+                "ops": 217.8660259802118,
+                "total": 0.7114464006153867,
+                "iterations": 1
+            }
+        },
+        {
+            "group": null,
+            "name": "test_solver_benchmark[DFS-dfs_solve-101]",
+            "fullname": "tests/test_performance/test_regression.py::test_solver_benchmark[DFS-dfs_solve-101]",
+            "params": {
+                "algo_name": "DFS",
+                "algo_func": "UNSERIALIZABLE[<function dfs_solve at 0x000001E2D9B80720>]",
+                "maze_size": 101
+            },
+            "param": "DFS-dfs_solve-101",
+            "extra_info": {},
+            "options": {
+                "disable_gc": false,
+                "timer": "perf_counter",
+                "min_rounds": 5,
+                "max_time": 1.0,
+                "min_time": 5e-06,
+                "warmup": false
+            },
+            "stats": {
+                "min": 0.010979600017890334,
+                "max": 0.016717900056391954,
+                "mean": 0.011824277338261406,
+                "stddev": 0.0009039745768086619,
+                "rounds": 75,
+                "median": 0.011655300040729344,
+                "iqr": 0.0007328000501729548,
+                "q1": 0.0113217500038445,
+                "q3": 0.012054550054017454,
+                "iqr_outliers": 4,
+                "stddev_outliers": 4,
+                "outliers": "4;4",
+                "ld15iqr": 0.010979600017890334,
+                "hd15iqr": 0.013370099943131208,
+                "ops": 84.57176463242835,
+                "total": 0.8868208003696054,
+                "iterations": 1
+            }
+        },
+        {
+            "group": null,
+            "name": "test_solver_benchmark[DFS-dfs_solve-121]",
+            "fullname": "tests/test_performance/test_regression.py::test_solver_benchmark[DFS-dfs_solve-121]",
+            "params": {
+                "algo_name": "DFS",
+                "algo_func": "UNSERIALIZABLE[<function dfs_solve at 0x000001E2D9B80720>]",
+                "maze_size": 121
+            },
+            "param": "DFS-dfs_solve-121",
+            "extra_info": {},
+            "options": {
+                "disable_gc": false,
+                "timer": "perf_counter",
+                "min_rounds": 5,
+                "max_time": 1.0,
+                "min_time": 5e-06,
+                "warmup": false
+            },
+            "stats": {
+                "min": 0.021365699940361083,
+                "max": 0.02690009993966669,
+                "mean": 0.02283489069803943,
+                "stddev": 0.000982857186785346,
+                "rounds": 43,
+                "median": 0.022667899960651994,
+                "iqr": 0.0008754250011406839,
+                "q1": 0.02220512501662597,
+                "q3": 0.023080550017766654,
+                "iqr_outliers": 2,
+                "stddev_outliers": 6,
+                "outliers": "6;2",
+                "ld15iqr": 0.021365699940361083,
+                "hd15iqr": 0.025687299901619554,
+                "ops": 43.79263352838639,
+                "total": 0.9819003000156954,
+                "iterations": 1
+            }
+        },
+        {
+            "group": null,
+            "name": "test_solver_benchmark[DFS-dfs_solve-151]",
+            "fullname": "tests/test_performance/test_regression.py::test_solver_benchmark[DFS-dfs_solve-151]",
+            "params": {
+                "algo_name": "DFS",
+                "algo_func": "UNSERIALIZABLE[<function dfs_solve at 0x000001E2D9B80720>]",
+                "maze_size": 151
+            },
+            "param": "DFS-dfs_solve-151",
+            "extra_info": {},
+            "options": {
+                "disable_gc": false,
+                "timer": "perf_counter",
+                "min_rounds": 5,
+                "max_time": 1.0,
+                "min_time": 5e-06,
+                "warmup": false
+            },
+            "stats": {
+                "min": 0.01194180001039058,
+                "max": 0.015126600046642125,
+                "mean": 0.012784984204795603,
+                "stddev": 0.0005962116473536369,
+                "rounds": 76,
+                "median": 0.012667000002693385,
+                "iqr": 0.0006815000087954104,
+                "q1": 0.012377750012092292,
+                "q3": 0.013059250020887703,
+                "iqr_outliers": 2,
+                "stddev_outliers": 22,
+                "outliers": "22;2",
+                "ld15iqr": 0.01194180001039058,
+                "hd15iqr": 0.014467000029981136,
+                "ops": 78.21675678135789,
+                "total": 0.9716587995644659,
+                "iterations": 1
+            }
+        },
+        {
+            "group": null,
+            "name": "test_solver_benchmark[GreedyBestFirst-greedy_best_first_solve-11]",
+            "fullname": "tests/test_performance/test_regression.py::test_solver_benchmark[GreedyBestFirst-greedy_best_first_solve-11]",
+            "params": {
+                "algo_name": "GreedyBestFirst",
+                "algo_func": "UNSERIALIZABLE[<function greedy_best_first_solve at 0x000001E2D9B80860>]",
+                "maze_size": 11
+            },
+            "param": "GreedyBestFirst-greedy_best_first_solve-11",
+            "extra_info": {},
+            "options": {
+                "disable_gc": false,
+                "timer": "perf_counter",
+                "min_rounds": 5,
+                "max_time": 1.0,
+                "min_time": 5e-06,
+                "warmup": false
+            },
+            "stats": {
+                "min": 0.000202000024728477,
+                "max": 0.000727799953892827,
+                "mean": 0.000217646056614651,
+                "stddev": 3.816855179720932e-05,
+                "rounds": 3969,
+                "median": 0.00020480004604905844,
+                "iqr": 5.699926987290382e-06,
+                "q1": 0.00020420004148036242,
+                "q3": 0.0002098999684676528,
+                "iqr_outliers": 631,
+                "stddev_outliers": 398,
+                "outliers": "398;631",
+                "ld15iqr": 0.000202000024728477,
+                "hd15iqr": 0.00021850003395229578,
+                "ops": 4594.615751621591,
+                "total": 0.8638371987035498,
+                "iterations": 1
+            }
+        },
+        {
+            "group": null,
+            "name": "test_solver_benchmark[GreedyBestFirst-greedy_best_first_solve-21]",
+            "fullname": "tests/test_performance/test_regression.py::test_solver_benchmark[GreedyBestFirst-greedy_best_first_solve-21]",
+            "params": {
+                "algo_name": "GreedyBestFirst",
+                "algo_func": "UNSERIALIZABLE[<function greedy_best_first_solve at 0x000001E2D9B80860>]",
+                "maze_size": 21
+            },
+            "param": "GreedyBestFirst-greedy_best_first_solve-21",
+            "extra_info": {},
+            "options": {
+                "disable_gc": false,
+                "timer": "perf_counter",
+                "min_rounds": 5,
+                "max_time": 1.0,
+                "min_time": 5e-06,
+                "warmup": false
+            },
+            "stats": {
+                "min": 0.0003853000234812498,
+                "max": 0.0010364999761804938,
+                "mean": 0.00041396235269220436,
+                "stddev": 6.333250782524375e-05,
+                "rounds": 2125,
+                "median": 0.0003918999573215842,
+                "iqr": 1.1325057130306959e-05,
+                "q1": 0.0003899999428540468,
+                "q3": 0.0004013249999843538,
+                "iqr_outliers": 346,
+                "stddev_outliers": 197,
+                "outliers": "197;346",
+                "ld15iqr": 0.0003853000234812498,
+                "hd15iqr": 0.0004186000442132354,
+                "ops": 2415.6786082031363,
+                "total": 0.8796699994709343,
+                "iterations": 1
+            }
+        },
+        {
+            "group": null,
+            "name": "test_solver_benchmark[GreedyBestFirst-greedy_best_first_solve-41]",
+            "fullname": "tests/test_performance/test_regression.py::test_solver_benchmark[GreedyBestFirst-greedy_best_first_solve-41]",
+            "params": {
+                "algo_name": "GreedyBestFirst",
+                "algo_func": "UNSERIALIZABLE[<function greedy_best_first_solve at 0x000001E2D9B80860>]",
+                "maze_size": 41
+            },
+            "param": "GreedyBestFirst-greedy_best_first_solve-41",
+            "extra_info": {},
+            "options": {
+                "disable_gc": false,
+                "timer": "perf_counter",
+                "min_rounds": 5,
+                "max_time": 1.0,
+                "min_time": 5e-06,
+                "warmup": false
+            },
+            "stats": {
+                "min": 0.0006708999862894416,
+                "max": 0.007118199951946735,
+                "mean": 0.0007544496689283722,
+                "stddev": 0.0002562029490869263,
+                "rounds": 1359,
+                "median": 0.0006850999779999256,
+                "iqr": 4.967502900399268e-05,
+                "q1": 0.0006779999530408531,
+                "q3": 0.0007276749820448458,
+                "iqr_outliers": 245,
+                "stddev_outliers": 62,
+                "outliers": "62;245",
+                "ld15iqr": 0.0006708999862894416,
+                "hd15iqr": 0.0008044000715017319,
+                "ops": 1325.4694662672591,
+                "total": 1.025297100073658,
+                "iterations": 1
+            }
+        },
+        {
+            "group": null,
+            "name": "test_solver_benchmark[GreedyBestFirst-greedy_best_first_solve-81]",
+            "fullname": "tests/test_performance/test_regression.py::test_solver_benchmark[GreedyBestFirst-greedy_best_first_solve-81]",
+            "params": {
+                "algo_name": "GreedyBestFirst",
+                "algo_func": "UNSERIALIZABLE[<function greedy_best_first_solve at 0x000001E2D9B80860>]",
+                "maze_size": 81
+            },
+            "param": "GreedyBestFirst-greedy_best_first_solve-81",
+            "extra_info": {},
+            "options": {
+                "disable_gc": false,
+                "timer": "perf_counter",
+                "min_rounds": 5,
+                "max_time": 1.0,
+                "min_time": 5e-06,
+                "warmup": false
+            },
+            "stats": {
+                "min": 0.008140799938701093,
+                "max": 0.010398200014606118,
+                "mean": 0.00875232583748993,
+                "stddev": 0.0005532667070084182,
+                "rounds": 89,
+                "median": 0.00860059994738549,
+                "iqr": 0.0007140999077819288,
+                "q1": 0.008310625096783042,
+                "q3": 0.00902472500456497,
+                "iqr_outliers": 4,
+                "stddev_outliers": 21,
+                "outliers": "21;4",
+                "ld15iqr": 0.008140799938701093,
+                "hd15iqr": 0.010259500006213784,
+                "ops": 114.25534407283779,
+                "total": 0.7789569995366037,
+                "iterations": 1
+            }
+        },
+        {
+            "group": null,
+            "name": "test_solver_benchmark[GreedyBestFirst-greedy_best_first_solve-101]",
+            "fullname": "tests/test_performance/test_regression.py::test_solver_benchmark[GreedyBestFirst-greedy_best_first_solve-101]",
+            "params": {
+                "algo_name": "GreedyBestFirst",
+                "algo_func": "UNSERIALIZABLE[<function greedy_best_first_solve at 0x000001E2D9B80860>]",
+                "maze_size": 101
+            },
+            "param": "GreedyBestFirst-greedy_best_first_solve-101",
+            "extra_info": {},
+            "options": {
+                "disable_gc": false,
+                "timer": "perf_counter",
+                "min_rounds": 5,
+                "max_time": 1.0,
+                "min_time": 5e-06,
+                "warmup": false
+            },
+            "stats": {
+                "min": 0.0062448999378830194,
+                "max": 0.010587200056761503,
+                "mean": 0.006856336437132475,
+                "stddev": 0.0008194613774501946,
+                "rounds": 140,
+                "median": 0.006551750004291534,
+                "iqr": 0.0006813499494455755,
+                "q1": 0.006350400042720139,
+                "q3": 0.0070317499921657145,
+                "iqr_outliers": 11,
+                "stddev_outliers": 13,
+                "outliers": "13;11",
+                "ld15iqr": 0.0062448999378830194,
+                "hd15iqr": 0.008071999996900558,
+                "ops": 145.85048577607867,
+                "total": 0.9598871011985466,
+                "iterations": 1
+            }
+        },
+        {
+            "group": null,
+            "name": "test_solver_benchmark[GreedyBestFirst-greedy_best_first_solve-121]",
+            "fullname": "tests/test_performance/test_regression.py::test_solver_benchmark[GreedyBestFirst-greedy_best_first_solve-121]",
+            "params": {
+                "algo_name": "GreedyBestFirst",
+                "algo_func": "UNSERIALIZABLE[<function greedy_best_first_solve at 0x000001E2D9B80860>]",
+                "maze_size": 121
+            },
+            "param": "GreedyBestFirst-greedy_best_first_solve-121",
+            "extra_info": {},
+            "options": {
+                "disable_gc": false,
+                "timer": "perf_counter",
+                "min_rounds": 5,
+                "max_time": 1.0,
+                "min_time": 5e-06,
+                "warmup": false
+            },
+            "stats": {
+                "min": 0.01923699991311878,
+                "max": 0.022964000003412366,
+                "mean": 0.02048301020618148,
+                "stddev": 0.0009822922557049135,
+                "rounds": 49,
+                "median": 0.02015450003091246,
+                "iqr": 0.0010891000856645405,
+                "q1": 0.01979559997562319,
+                "q3": 0.02088470006128773,
+                "iqr_outliers": 2,
+                "stddev_outliers": 14,
+                "outliers": "14;2",
+                "ld15iqr": 0.01923699991311878,
+                "hd15iqr": 0.022580399992875755,
+                "ops": 48.82094916391802,
+                "total": 1.0036675001028925,
+                "iterations": 1
+            }
+        },
+        {
+            "group": null,
+            "name": "test_solver_benchmark[GreedyBestFirst-greedy_best_first_solve-151]",
+            "fullname": "tests/test_performance/test_regression.py::test_solver_benchmark[GreedyBestFirst-greedy_best_first_solve-151]",
+            "params": {
+                "algo_name": "GreedyBestFirst",
+                "algo_func": "UNSERIALIZABLE[<function greedy_best_first_solve at 0x000001E2D9B80860>]",
+                "maze_size": 151
+            },
+            "param": "GreedyBestFirst-greedy_best_first_solve-151",
+            "extra_info": {},
+            "options": {
+                "disable_gc": false,
+                "timer": "perf_counter",
+                "min_rounds": 5,
+                "max_time": 1.0,
+                "min_time": 5e-06,
+                "warmup": false
+            },
+            "stats": {
+                "min": 0.04057540011126548,
+                "max": 0.04366440000012517,
+                "mean": 0.042148308681688555,
+                "stddev": 0.0008626894348161075,
+                "rounds": 23,
+                "median": 0.042119599995203316,
+                "iqr": 0.0012255250185262412,
+                "q1": 0.041585324943298474,
+                "q3": 0.042810849961824715,
+                "iqr_outliers": 0,
+                "stddev_outliers": 9,
+                "outliers": "9;0",
+                "ld15iqr": 0.04057540011126548,
+                "hd15iqr": 0.04366440000012517,
+                "ops": 23.7257444314593,
+                "total": 0.9694110996788368,
+                "iterations": 1
+            }
+        },
+        {
+            "group": null,
+            "name": "test_solver_benchmark[WallFollower-wall_follower_solve-11]",
+            "fullname": "tests/test_performance/test_regression.py::test_solver_benchmark[WallFollower-wall_follower_solve-11]",
+            "params": {
+                "algo_name": "WallFollower",
+                "algo_func": "UNSERIALIZABLE[<function wall_follower_solve at 0x000001E2D9B809A0>]",
+                "maze_size": 11
+            },
+            "param": "WallFollower-wall_follower_solve-11",
+            "extra_info": {},
+            "options": {
+                "disable_gc": false,
+                "timer": "perf_counter",
+                "min_rounds": 5,
+                "max_time": 1.0,
+                "min_time": 5e-06,
+                "warmup": false
+            },
+            "stats": {
+                "min": 0.0004694999661296606,
+                "max": 0.001227000029757619,
+                "mean": 0.0005071594519859445,
+                "stddev": 7.313899313961807e-05,
+                "rounds": 1899,
+                "median": 0.0004789999220520258,
+                "iqr": 1.5675032045692205e-05,
+                "q1": 0.00047479989007115364,
+                "q3": 0.0004904749221168458,
+                "iqr_outliers": 346,
+                "stddev_outliers": 236,
+                "outliers": "236;346",
+                "ld15iqr": 0.0004694999661296606,
+                "hd15iqr": 0.0005141000729054213,
+                "ops": 1971.7664653279774,
+                "total": 0.9630957993213087,
+                "iterations": 1
+            }
+        },
+        {
+            "group": null,
+            "name": "test_solver_benchmark[WallFollower-wall_follower_solve-21]",
+            "fullname": "tests/test_performance/test_regression.py::test_solver_benchmark[WallFollower-wall_follower_solve-21]",
+            "params": {
+                "algo_name": "WallFollower",
+                "algo_func": "UNSERIALIZABLE[<function wall_follower_solve at 0x000001E2D9B809A0>]",
+                "maze_size": 21
+            },
+            "param": "WallFollower-wall_follower_solve-21",
+            "extra_info": {},
+            "options": {
+                "disable_gc": false,
+                "timer": "perf_counter",
+                "min_rounds": 5,
+                "max_time": 1.0,
+                "min_time": 5e-06,
+                "warmup": false
+            },
+            "stats": {
+                "min": 0.002002099994570017,
+                "max": 0.0034268000163137913,
+                "mean": 0.0021312572044490646,
+                "stddev": 0.00021289527577848997,
+                "rounds": 465,
+                "median": 0.0020382999209687114,
+                "iqr": 0.00010727500193752348,
+                "q1": 0.0020198000129312277,
+                "q3": 0.002127075014868751,
+                "iqr_outliers": 70,
+                "stddev_outliers": 57,
+                "outliers": "57;70",
+                "ld15iqr": 0.002002099994570017,
+                "hd15iqr": 0.0022896999726071954,
+                "ops": 469.2066250438799,
+                "total": 0.991034600068815,
+                "iterations": 1
+            }
+        },
+        {
+            "group": null,
+            "name": "test_solver_benchmark[WallFollower-wall_follower_solve-41]",
+            "fullname": "tests/test_performance/test_regression.py::test_solver_benchmark[WallFollower-wall_follower_solve-41]",
+            "params": {
+                "algo_name": "WallFollower",
+                "algo_func": "UNSERIALIZABLE[<function wall_follower_solve at 0x000001E2D9B809A0>]",
+                "maze_size": 41
+            },
+            "param": "WallFollower-wall_follower_solve-41",
+            "extra_info": {},
+            "options": {
+                "disable_gc": false,
+                "timer": "perf_counter",
+                "min_rounds": 5,
+                "max_time": 1.0,
+                "min_time": 5e-06,
+                "warmup": false
+            },
+            "stats": {
+                "min": 0.00840680010151118,
+                "max": 0.012177000055089593,
+                "mean": 0.00897925578204817,
+                "stddev": 0.0005322963963390612,
+                "rounds": 95,
+                "median": 0.008880499983206391,
+                "iqr": 0.0005419999069999903,
+                "q1": 0.008608300006017089,
+                "q3": 0.00915029991301708,
+                "iqr_outliers": 5,
+                "stddev_outliers": 11,
+                "outliers": "11;5",
+                "ld15iqr": 0.00840680010151118,
+                "hd15iqr": 0.010062200017273426,
+                "ops": 111.36780422262343,
+                "total": 0.853029299294576,
+                "iterations": 1
+            }
+        },
+        {
+            "group": null,
+            "name": "test_solver_benchmark[WallFollower-wall_follower_solve-81]",
+            "fullname": "tests/test_performance/test_regression.py::test_solver_benchmark[WallFollower-wall_follower_solve-81]",
+            "params": {
+                "algo_name": "WallFollower",
+                "algo_func": "UNSERIALIZABLE[<function wall_follower_solve at 0x000001E2D9B809A0>]",
+                "maze_size": 81
+            },
+            "param": "WallFollower-wall_follower_solve-81",
+            "extra_info": {},
+            "options": {
+                "disable_gc": false,
+                "timer": "perf_counter",
+                "min_rounds": 5,
+                "max_time": 1.0,
+                "min_time": 5e-06,
+                "warmup": false
+            },
+            "stats": {
+                "min": 0.031108500086702406,
+                "max": 0.03459419996943325,
+                "mean": 0.0324241379275918,
+                "stddev": 0.0007297435026455087,
+                "rounds": 29,
+                "median": 0.03227780002634972,
+                "iqr": 0.001182124949991703,
+                "q1": 0.0318793999904301,
+                "q3": 0.033061524940421805,
+                "iqr_outliers": 0,
+                "stddev_outliers": 8,
+                "outliers": "8;0",
+                "ld15iqr": 0.031108500086702406,
+                "hd15iqr": 0.03459419996943325,
+                "ops": 30.841220890225586,
+                "total": 0.9402999999001622,
+                "iterations": 1
+            }
+        },
+        {
+            "group": null,
+            "name": "test_solver_benchmark[WallFollower-wall_follower_solve-101]",
+            "fullname": "tests/test_performance/test_regression.py::test_solver_benchmark[WallFollower-wall_follower_solve-101]",
+            "params": {
+                "algo_name": "WallFollower",
+                "algo_func": "UNSERIALIZABLE[<function wall_follower_solve at 0x000001E2D9B809A0>]",
+                "maze_size": 101
+            },
+            "param": "WallFollower-wall_follower_solve-101",
+            "extra_info": {},
+            "options": {
+                "disable_gc": false,
+                "timer": "perf_counter",
+                "min_rounds": 5,
+                "max_time": 1.0,
+                "min_time": 5e-06,
+                "warmup": false
+            },
+            "stats": {
+                "min": 0.04404899990186095,
+                "max": 0.05543469998519868,
+                "mean": 0.04651150909591128,
+                "stddev": 0.0024010027991846427,
+                "rounds": 22,
+                "median": 0.04601420002290979,
+                "iqr": 0.001963100046850741,
+                "q1": 0.045205899979919195,
+                "q3": 0.047169000026769936,
+                "iqr_outliers": 1,
+                "stddev_outliers": 3,
+                "outliers": "3;1",
+                "ld15iqr": 0.04404899990186095,
+                "hd15iqr": 0.05543469998519868,
+                "ops": 21.500054920555304,
+                "total": 1.023253200110048,
+                "iterations": 1
+            }
+        },
+        {
+            "group": null,
+            "name": "test_solver_benchmark[WallFollower-wall_follower_solve-121]",
+            "fullname": "tests/test_performance/test_regression.py::test_solver_benchmark[WallFollower-wall_follower_solve-121]",
+            "params": {
+                "algo_name": "WallFollower",
+                "algo_func": "UNSERIALIZABLE[<function wall_follower_solve at 0x000001E2D9B809A0>]",
+                "maze_size": 121
+            },
+            "param": "WallFollower-wall_follower_solve-121",
+            "extra_info": {},
+            "options": {
+                "disable_gc": false,
+                "timer": "perf_counter",
+                "min_rounds": 5,
+                "max_time": 1.0,
+                "min_time": 5e-06,
+                "warmup": false
+            },
+            "stats": {
+                "min": 0.04796360002364963,
+                "max": 0.051000599982216954,
+                "mean": 0.04962421000818722,
+                "stddev": 0.0008405898235450232,
+                "rounds": 20,
+                "median": 0.0497401500470005,
+                "iqr": 0.0012350999750196934,
+                "q1": 0.04891105002025142,
+                "q3": 0.050146149995271116,
+                "iqr_outliers": 0,
+                "stddev_outliers": 6,
+                "outliers": "6;0",
+                "ld15iqr": 0.04796360002364963,
+                "hd15iqr": 0.051000599982216954,
+                "ops": 20.15145429690499,
+                "total": 0.9924842001637444,
+                "iterations": 1
+            }
+        },
+        {
+            "group": null,
+            "name": "test_solver_benchmark[WallFollower-wall_follower_solve-151]",
+            "fullname": "tests/test_performance/test_regression.py::test_solver_benchmark[WallFollower-wall_follower_solve-151]",
+            "params": {
+                "algo_name": "WallFollower",
+                "algo_func": "UNSERIALIZABLE[<function wall_follower_solve at 0x000001E2D9B809A0>]",
+                "maze_size": 151
+            },
+            "param": "WallFollower-wall_follower_solve-151",
+            "extra_info": {},
+            "options": {
+                "disable_gc": false,
+                "timer": "perf_counter",
+                "min_rounds": 5,
+                "max_time": 1.0,
+                "min_time": 5e-06,
+                "warmup": false
+            },
+            "stats": {
+                "min": 0.08632130001205951,
+                "max": 0.09126410004682839,
+                "mean": 0.08924588183237409,
+                "stddev": 0.0014607779058298032,
+                "rounds": 11,
+                "median": 0.08908529998734593,
+                "iqr": 0.0017440499213989824,
+                "q1": 0.08864332505618222,
+                "q3": 0.0903873749775812,
+                "iqr_outliers": 0,
+                "stddev_outliers": 4,
+                "outliers": "4;0",
+                "ld15iqr": 0.08632130001205951,
+                "hd15iqr": 0.09126410004682839,
+                "ops": 11.204998813034848,
+                "total": 0.981704700156115,
+                "iterations": 1
+            }
+        }
+    ],
+    "datetime": "2025-10-08T04:39:58.687785+00:00",
+    "version": "5.1.0"
+}
